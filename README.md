@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @yusuf-burhanpur
 - 👀 I’m interested in travelling and adventrous sports
-- 🌱 I’m currently Working as a Junior Software Developer at Betsperts Group
+- 🌱 I’m currently Working as a Software Developer at Betsperts Group (USA)
 - 📫 How to reach me yusufmustafa206@gmail.com
 
 <!---
